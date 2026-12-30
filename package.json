@@ -1,0 +1,12 @@
+{
+  "name": "shared-ledger",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/ledger.test.mjs test/interface.test.mjs",
+    "preview": "node test/preview.mjs"
+  },
+  "devDependencies": {
+    "jsdom": "26.1.0"
+  }
+}
